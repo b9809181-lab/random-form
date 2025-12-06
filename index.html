@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>隨機分派問卷</title>
+<script>
+    function redirect() {
+        // 四卷問卷網址
+        var forms = [
+            "https://docs.google.com/forms/d/e/1FAIpQLSecpgj3n0_HrkNCaw7OMOAffBDTC8AJId-eGudXNF1By9QsHQ/viewform?usp=header", // A 故事 + 高可信
+            "https://docs.google.com/forms/d/e/1FAIpQLSc8fmeR9JuLNlTDtY7UTeI6ECjBDleoWX7gL4QBfLD3rOrwBQ/viewform?usp=header", // B 闡述 + 高可信
+            "https://docs.google.com/forms/d/e/1FAIpQLSfzuHji9hYe_TWfUglSy2sFc_LlwiZADQo0fIy41PHQnJB59Q/viewform?usp=header", // C 故事 + 低可信
+            "https://docs.google.com/forms/d/e/1FAIpQLSdmsp7bm9iO6IZ3rb8Q0DpGNATk04bhrawEU3_b5DuE4SIJwg/viewform?usp=header"  // D 闡述 + 低可信
+        ];
+
+        // 0-3 隨機
+        var pick = Math.floor(Math.random() * 4);
+        window.location.href = forms[pick];
+    }
+</script>
+</head>
+<body onload="redirect()">
+<p>正在隨機分配問卷，請稍候…</p>
+</body>
+</html>
